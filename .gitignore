@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+.flight-state*
+node_modules/
+*.csv
+*.png
+*.jpg
+*.log
+.DS_Store
+*.tmp
+*.txt
+.run.lock
